@@ -22,4 +22,4 @@ Una vez arranque la aplicación se mostrará el siguiente mensaje en consola.
 
 [[images/manual_ambiente_desarrollo_7.png]]
 
-Para acceder a la aplicación se debe acceder a http://localhost:8080/
+Para acceder a la aplicación se debe acceder a [http://localhost:8080/](http://localhost:8080/)
