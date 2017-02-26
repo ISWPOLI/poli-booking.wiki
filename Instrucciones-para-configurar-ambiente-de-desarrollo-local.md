@@ -12,11 +12,11 @@ Luego se debe importar el proyecto al IDE de preferencia. En el caso de Eclipse 
 
 Una vez importado el proyecto en Eclipse se debe instalar las dependencias del proyecto. Primero se debe instalar las dependencias de NPM:
 
-[[images/npm_install]]
+[[images/npm_install.png]]
 
 Y luego se debe instalar las dependencias de Bower:
 
-[[images/bower_install]]
+[[images/bower_install.png]]
 
 La aplicación se ejecuta como una aplicación Java.
 
