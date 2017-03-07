@@ -31,3 +31,6 @@ Una vez arranque la aplicación se mostrará el siguiente mensaje en consola.
 [[images/manual_ambiente_desarrollo_7.png]]
 
 Para acceder a la aplicación se debe acceder a [http://localhost:8080/](http://localhost:8080/)
+
+En local se usa la base de datos H2 en memoria, para hacer consultas sobre esta base de datos se puede usar este link:
+localhost:8080/h2-console/
