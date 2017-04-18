@@ -1,5 +1,5 @@
 El ambiente de QA puede accederse en esta URL:
-http://custom-env.v3spb8zfrz.us-east-1.elasticbeanstalk.com:5000/
+http://custom-env-1.d5pc2n3pxp.us-east-1.elasticbeanstalk.com/
 
 Usuario administrador por defecto:
 username: admin
